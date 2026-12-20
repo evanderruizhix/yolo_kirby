@@ -1,0 +1,10 @@
+path: C:/Users/Evander/Downloads/CITRA DIGITAL/Makalah 2/dataset_final
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 3
+names:
+  0: car
+  1: light_bulb
+  2: traffic_cone
