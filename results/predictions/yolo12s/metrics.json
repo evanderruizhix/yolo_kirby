@@ -1,0 +1,15 @@
+{
+  "model": "yolo12s",
+  "n_test": 300,
+  "mAP50": 0.23047143832838612,
+  "mAP50-95": 0.13731894893579447,
+  "precision": 0.36933943537558817,
+  "recall": 0.2857603434508976,
+  "accuracy_top1": 0.24666666666666667,
+  "macro_f1": 0.27940785756968006,
+  "n_tidak_terdeteksi": 103,
+  "conf_threshold": 0.05,
+  "iou_threshold": 0.7,
+  "waktu_ms_mean": 17.384801246665422,
+  "waktu_ms_median": 15.876685500643362
+}

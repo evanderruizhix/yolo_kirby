@@ -1,0 +1,15 @@
+{
+  "model": "yolov8s",
+  "n_test": 300,
+  "mAP50": 0.1582530286919529,
+  "mAP50-95": 0.09111359266393387,
+  "precision": 0.3906741394701245,
+  "recall": 0.17,
+  "accuracy_top1": 0.19666666666666666,
+  "macro_f1": 0.27953886018402146,
+  "n_tidak_terdeteksi": 178,
+  "conf_threshold": 0.05,
+  "iou_threshold": 0.7,
+  "waktu_ms_mean": 12.155390493332257,
+  "waktu_ms_median": 12.121000999741227
+}
