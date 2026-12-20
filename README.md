@@ -7,29 +7,30 @@ This study evaluates the cross-domain object detection generalization of three s
 ## Repository Structure
 
 ```text
-├── data/                        # Source-domain (real-world) & target-domain (Kirby Mouthful Mode) datasets
+├── data/                        # Datasets
+├── docs/                        # Paper report
 ├── models/                      # Best fine-tuned model weight checkpoints
 │   ├── yolov8s_best.pt
 │   ├── yolo12s_best.pt
 │   └── yolo26s_best.pt
 ├── results/
-│   ├── figures/                 # Figures and confusion matrices used in the paper
-│   ├── metrics/
+│   ├── figures/                 # Figures used in paper
+│   ├── metrics/                 # Metrics results
 │   │   ├── comparison.csv
 │   │   └── zeroshot_car_comparison.csv
-│   ├── predictions/             # Qualitative prediction outputs on the test set
-│   └── yolo_runs/               # Full YOLO training and validation logs/outputs
+│   ├── predictions/             # Qualitative prediction outputs on test set
+│   └── yolo_runs/               # Full YOLO training and validation logs
 ├── scripts/
-│   ├── train_yolo.py            # Fine-tuning script for YOLOv8s, YOLO12s, and YOLO26s
-│   ├── evaluate.py              # Evaluation script for fine-tuned models on the test set
-│   ├── eval_zeroshot_car.py     # Zero-shot evaluation script (pretrained COCO) on the car class
-│   └── make_qualitative_figs.py # Script to generate qualitative figures (correct & failure cases)
+│   ├── train_yolo.py            # Fine-tuning script for YOLO models
+│   ├── evaluate.py              # Evaluation script
+│   ├── eval_zeroshot_car.py     # Zero-shot evaluation script (car class)
+│   └── make_qualitative_figs.py # Script to generate qualitative figures 
 ├── src/                         # Supporting modules
 │   ├── config.py                # Path and hyperparameter configuration
 │   ├── dataset.py               # Dataset management utilities
 │   ├── detector.py              # YOLO inference and detector wrapper
-│   ├── metrics.py               # Evaluation metric computations (mAP, F1, etc.)
-│   └── visualization.py         # Visualization utilities for results and confusion matrices
+│   ├── metrics.py               # Evaluation metric computations 
+│   └── visualization.py         # Visualization utilities 
 ├── pyproject.toml               # Project configuration and dependencies
 └── uv.lock                      # Dependency lockfile (uv)
 ```
@@ -113,6 +114,5 @@ uv run python scripts/make_qualitative_figs.py
 
 ## Author
 
-**Ahmad Evander Ruizhi Xavier** (18223064)  
-Informatics Study Program  
-School of Electrical Engineering and Informatics, Institut Teknologi Bandung
+- **Ahmad Evander Ruizhi Xavier** (18223064)
+- Information Systems and Technology, School of Electrical Engineering and Informatics, Institut Teknologi Bandung
